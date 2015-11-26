@@ -1,4 +1,0 @@
-##   Agregando! | Adding!
-```
-git add .
-```
